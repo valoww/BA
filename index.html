@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05060a" />
+    <title>NEON//ZERO — FPS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game" aria-label="Jeu FPS NEON ZERO"></canvas>
+      <div class="fx scanlines"></div>
+      <div class="fx vignette"></div>
+      <div id="damage-flash"></div>
+
+      <section id="hud" aria-label="Tableau de bord">
+        <div class="hud-block health-block">
+          <span>PV</span>
+          <strong id="health">100</strong>
+          <div class="bar"><i id="health-bar"></i></div>
+        </div>
+        <div class="hud-block wave-block">
+          <span>WAVE</span>
+          <strong id="wave">01</strong>
+          <small>SCORE <b id="score">000000</b></small>
+        </div>
+        <div class="hud-block ammo-block">
+          <span>ARME</span>
+          <strong id="ammo">24 / ∞</strong>
+          <small id="dash">DASH PRÊT</small>
+        </div>
+        <div id="combo">x1</div>
+      </section>
+
+      <div id="announce" aria-live="polite"></div>
+
+      <section id="menu" class="overlay">
+        <div class="panel">
+          <p class="eyebrow">ARCADE PROTOCOL // 01</p>
+          <h1>NEON<span>//</span>ZERO</h1>
+          <p class="tagline">FPS RAYTRACÉ. ZÉRO DÉPENDANCE. TOUTE LA CHAINE.</p>
+          <div class="controls">
+            <div><kbd>WASD</kbd><span>Se déplacer</span></div>
+            <div><kbd>Souris</kbd><span>Viser</span></div>
+            <div><kbd>Clic</kbd><span>Tirer</span></div>
+            <div><kbd>R</kbd><span>Recharger</span></div>
+            <div><kbd>Shift</kbd><span>Sprint</span></div>
+            <div><kbd>Espace</kbd><span>Dash</span></div>
+            <div><kbd>Échap</kbd><span>Pause</span></div>
+          </div>
+          <button id="start" type="button">ENTRER DANS LA GRILLE</button>
+        </div>
+      </section>
+
+      <section id="pause" class="overlay hidden">
+        <div class="panel compact">
+          <p class="eyebrow">SIGNAL INTERROMPU</p>
+          <h2>PAUSE</h2>
+          <button id="resume" type="button">REPRENDRE</button>
+        </div>
+      </section>
+
+      <section id="gameover" class="overlay hidden">
+        <div class="panel compact">
+          <p class="eyebrow">CONNEXION PERDUE</p>
+          <h2>GAME OVER</h2>
+          <div class="stats">
+            <div><span>Score</span><strong id="final-score">0</strong></div>
+            <div><span>Wave</span><strong id="final-wave">1</strong></div>
+            <div><span>Kills</span><strong id="final-kills">0</strong></div>
+          </div>
+          <button id="restart" type="button">REJOUER</button>
+        </div>
+      </section>
+    </main>
+    <script src="engine.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

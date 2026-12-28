@@ -1,0 +1,10 @@
+{
+  "name": "ba-neon-fps",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "check": "node --check engine.js && node --check game.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
