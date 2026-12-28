@@ -1,4 +1,4 @@
-import {
+const {
   MAP,
   clamp,
   castRay,
@@ -6,7 +6,7 @@ import {
   hasLineOfSight,
   moveWithCollision,
   rayCircleIntersection,
-} from './engine.js';
+} = globalThis.BAEngine;
 
 const canvas = document.querySelector('#game');
 const ctx = canvas.getContext('2d', { alpha: false });

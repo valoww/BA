@@ -1,6 +1,6 @@
-import test from 'node:test';
-import assert from 'node:assert/strict';
-import {
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const {
   MAP,
   MAP_WIDTH,
   castRay,
@@ -8,7 +8,7 @@ import {
   hasLineOfSight,
   moveWithCollision,
   rayCircleIntersection,
-} from '../engine.js';
+} = require('../engine.js');
 
 test('la carte est rectangulaire et fermée', () => {
   assert.ok(MAP.every((row) => row.length === MAP_WIDTH));

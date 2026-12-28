@@ -4,7 +4,7 @@ FPS arcade jouable dans le navigateur, rendu en Canvas avec raycasting 3D, ennem
 
 ## Lancer
 
-Ouvrir `index.html` dans un navigateur moderne, ou servir le dossier en local :
+Double-cliquer sur `index.html`, ou servir le dossier en local :
 
 ```bash
 python3 -m http.server 8000
